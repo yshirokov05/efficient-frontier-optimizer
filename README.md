@@ -1,5 +1,7 @@
 # Efficient Frontier Optimizer
 
+**[Open the live app](https://yshirokov-efficient-frontier.streamlit.app)** (hosted free on Streamlit Community Cloud; it may take a few seconds to wake up)
+
 Finds the best way to split money across a set of assets. It simulates thousands of random portfolios, plots each one's expected return against its risk, and picks out the mix with the highest **Sharpe ratio** (the most return per unit of risk). Then it solves the same problem exactly with an optimizer to check the simulation's answer.
 
 ![Efficient frontier](images/frontier.png)
