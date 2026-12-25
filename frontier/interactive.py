@@ -17,7 +17,7 @@ def frontier_chart(res, accent, min_vol_color="#3355B5"):
     sims = res.sims[["Volatility", "Return", "Sharpe"]]
     if len(sims) > MAX_DOTS:
         sims = sims.sample(MAX_DOTS, random_state=0)
-    pct = alt.Axis(format=".0%")
+    pct = alt.Axis(format=".0%", tickCount=8)
     x = alt.X("Volatility:Q", title="Volatility (yearly)", axis=pct, scale=alt.Scale(zero=True))
     y = alt.Y("Return:Q", title="Expected return (yearly)", axis=pct, scale=alt.Scale(zero=False))
 
